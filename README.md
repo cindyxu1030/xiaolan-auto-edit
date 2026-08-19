@@ -1,3 +1,5 @@
+
+
 # 小蓝的 AI 自动剪辑技能（xiaolan-auto-edit）
 
 中文 | [English](README.en.md)
@@ -32,7 +34,7 @@
 <你的技能目录>/xiaolan-broll/
 ```
 
-触发词写在每个技能 frontmatter 的 `description` 里，中英文都行（"剪我的口播" / "edit my a-roll"）。
+触发词写在每个技能 frontmatter 的 `description` 里，中英文都行（"口播剪辑" / "edit my a-roll"）。
 
 ## 依赖
 
